@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <h1>TaskFlow<span>.</span></h1>
+            <p>Manage your work smartly</p>
+        </div>
+
+        <!-- Add Task Form -->
+        <form class="add-task-form" id="task-form">
+
+            <input
+                type="text"
+                id="task-input"
+                placeholder="Enter a new task..."
+                required
+            >
+
+            <select id="task-priority">
+                <option value="low">Low Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="high">High Priority</option>
+            </select>
+
+            <button type="submit">+ Add Task</button>
+
+        </form>
+
+    </header>
+
+
+    <!-- Kanban Board -->
+    <main class="board" id="board">
+
+        <!-- To Do -->
+        <section class="column">
+
+            <div class="column-header">
+                <h2>To Do</h2>
+                <span class="task-count" id="todo-count">0</span>
+            </div>
+
+            <div class="task-list" id="todo-list"></div>
+
+        </section>
+
+
+        <!-- In Progress -->
+        <section class="column">
+
+            <div class="column-header">
+                <h2>In Progress</h2>
+                <span class="task-count" id="doing-count">0</span>
+            </div>
+
+            <div class="task-list" id="doing-list"></div>
+
+        </section>
+
+
+        <!-- Done -->
+        <section class="column">
+
+            <div class="column-header">
+                <h2>Done</h2>
+                <span class="task-count" id="done-count">0</span>
+            </div>
+
+            <div class="task-list" id="done-list"></div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
