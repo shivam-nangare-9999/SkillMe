@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>TaskFlow.</h1>
+            <p>Manage your work smartly</p>
+        </div>
+
+        <form id="task-form" class="add-task-form">
+            <input type="text" id="task-input" placeholder="Enter a new task..." required>
+
+            <select id="task-priority">
+                <option value="low">Low Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="high">High Priority</option>
+            </select>
+
+            <button type="submit">+ Add Task</button>
+        </form>
+    </header>
+
+    <!-- Week 3 Features -->
+    <section class="week3-controls">
+
+        <input type="text" id="search-input" placeholder="Search tasks...">
+
+        <button type="button" id="import-btn">
+            Import Sample Tasks
+        </button>
+
+        <p id="import-message" role="status"></p>
+
+    </section>
+
+    <main class="board" id="board">
+
+        <section class="column">
+            <div class="column-header">
+                <h2>To Do</h2>
+                <span id="todo-count">0</span>
+            </div>
+            <div class="task-list" id="todo-list"></div>
+        </section>
+
+        <section class="column">
+            <div class="column-header">
+                <h2>In Progress</h2>
+                <span id="doing-count">0</span>
+            </div>
+            <div class="task-list" id="doing-list"></div>
+        </section>
+
+        <section class="column">
+            <div class="column-header">
+                <h2>Done</h2>
+                <span id="done-count">0</span>
+            </div>
+            <div class="task-list" id="done-list"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
